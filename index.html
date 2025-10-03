@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EC Filter Bottles</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=ADLaM+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <header class="site-header">
+    <div class="logo-container">
+      <img src="images/logo.png" alt="Logo" class="logo" />
+      <span class="brand-name">Ec Filter Bottles</span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="ourstory.html">Our Story</a>
+      <a href="technology.html">Technology</a>
+      <a href="shop.html">Shop</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+      <div class="icons">
+        <a href="login.html"><i class="fa-solid fa-user-circle"></i></a>
+        <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero / Slider -->
+  <section class="hero">
+    <div class="slides">
+      <img src="images/home1.png" alt="Water Slide 1" class="active" />
+      <img src="images/home2.png" alt="Water Slide 2" />
+      <img src="images/home3.png" alt="Water Slide 3" />
+      <img src="images/home4.png" alt="Water Slide 4" />
+    </div>
+
+    <div class="dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </section>
+
+  <script>
+    // Simple automatic slider
+    const slides = document.querySelectorAll('.slides img');
+    const dots = document.querySelectorAll('.dot');
+    let current = 0;
+
+    function showSlide(index) {
+      slides.forEach((s,i) => s.classList.toggle('active', i===index));
+      dots.forEach((d,i) => d.classList.toggle('active', i===index));
+    }
+
+    setInterval(() => {
+      current = (current + 1) % slides.length;
+      showSlide(current);
+    }, 2500);
+  </script>
+
+ 
+<section class="tech-section">
+
+  <!-- Left: Slideshow -->
+  <div class="tech-card tech-slideshow">
+    <div class="tech-slides">
+      <img src="images/img1.png" alt="Filtering muddy water 1">
+      <img src="images/img2.png" alt="Filtering muddy water 2">
+      <img src="images/img3.png" alt="Filtering muddy water 3">
+      <img src="images/img4.png" alt="Filtering muddy water 4">
+      <img src="images/img5.png" alt="Filtering muddy water 5">
+    </div>
+  </div>
+
+  <!-- Right: Static image -->
+  <div class="tech-card overlay-card">
+    <img src="images/homeimg2.png" alt="Space filtration">
+  </div>
+</section>
+
+
+
+
+     <div class="h-section h-sectionone">
+    <div class="h-text">
+      <p>Most water filter bottles miss viruses. Ours doesn’t. Whether you’re hiking, camping, or traveling abroad, you need a water filtration bottle you can count on.
+      Contaminated water can carry viruses like Hepatitis A – and most filtered water bottles don't remove viruses. Our water filtration bottle captures viruses other bottles miss.
+      Made from sugarcane bioplastic, it's the most eco-friendly water purifier bottle available and trusted by 500,000+ adventurers worldwide.</p><br><br>
+    </div>
+    <div class="h-image">
+      <img src="images/bottles 1.png" alt="Water bottles">
+    </div>
+  </div>
+
+  <!-- Second Section -->
+  <div class="h-section h-sectiontwo">
+    <div class="h-image">
+      <img src="images/bottles2.png" alt="Eco-friendly bottles">
+    </div>
+    <div class="h-text">
+      <p>Swiss engineered, pure water fast. Our bottles and filters deliver pure water fast. They work by simply filling and squeezing the bottle as you would with any sport bottle.
+      No chemicals, no hard pressing, no suction and no straws. They are made of odorless FDA compliant food grade materials which do not emit chemicals in warm weather.
+      They are also BPA and phthalate free, yet powerful enough to filter bacteria, pathogens, protozoa, some virus and a host of other contaminants from water sources all around the world.</p>
+    </div>
+  </div>
+
+  <div class="features-container">
+    <!-- Left Card -->
+    <div class="feature-text">
+      <ul>
+        <li>Better protection for you. Better protection for your environment. Water Bottle filters viruses.</li>
+        <li>Buyer beware: "filtered" doesn’t always mean safe. Most filter water bottles use basic filters that can’t eliminate dangerous viruses like Hepatitis A, leaving you at risk.</li>
+        <li>Ec Filter Bottle water filtration bottles use triple filtration technology.</li>
+        <li>The filter water bottles combine three nano-filtration methods, including electropositive filtration, to capture contaminants down to viruses as tiny as 0.03 microns.</li>
+        <li>Ec Filter Bottle is the most eco-friendly bottle available.</li>
+        <li>Crafted from durable, machine-washable sugarcane bioplastic, our water purifier bottles are built to last. Each filter replaces 400 single-use plastic bottles, protecting both you and the planet.</li>
+      </ul>
+    </div>
+
+  
+    <div class="feature-image">
+      <img src="images/homeimg3.png" alt="Filter Bottle">
+    </div>
+  </div>
+
+
+<div class="home-wrapper">
+  <div class="hpromo-banner">
+    <img src="images/shopnow.jpeg" alt="Sale Banner">
+    <div class="hpromo-text">
+      <h2>End of Season Sale</h2>
+      <button class="hcta-btn">Shop Now</button>
+    </div>
+  </div>
+
+
+  <div class="hproduct-slider">
+    <img src="images/homeimg5.png" class="show" alt="Product 1">
+    <img src="images/homeimg6.png" alt="Product 2">
+    <img src="images/homeimg7.png" alt="Product 3">
+  </div>
+</div>
+
+
+ <section class="testimonial-section">
+  <h2>What our customer says</h2>
+
+  <div class="card-container">
+    <div class="card" id="card1">
+      <h3></h3>
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <p></p>
+    </div>
+    <div class="card" id="card2">
+      <h3></h3>
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <p></p>
+    </div>
+    <div class="card" id="card3">
+      <h3></h3>
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <p></p>
+    </div>
+  </div>
+</section>
+
+
+<script>
+  const testimonials = [
+    {
+      name: "Matt",
+      text: "Water-Bottles was very responsive to my questions. Delivery was timely and having the water bottle gave us confidence about drinking water in South American countries."
+    },
+    {
+      name: "Kim Twohig",
+      text: "This product was excellent and with travelling to Africa, had no problems at all and was not concerned about the water in Africa. Perfect for travel."
+    },
+    {
+      name: "Sharon",
+      text: "I got this for a trip to India and all the water I drank went through the filtration system in this bottle."
+    },
+    {
+      name: "Twohig",
+      text: "I tested this with pepper and a little bit of dirt. After filtration I had no particulates in the water. It tasted just like my filtered tap water."
+    },
+    {
+      name: "Rhiannon",
+      text: "I find the size of the bottle just a bit smaller than expected, but the performance of the filter is simple and effective."
+    },
+    {
+      name: "Katherine P.",
+      text: "I live in a very old apartment with very old pipes, but this water bottle’s built-in filter improves the taste and quality."
+    }
+  ];
+
+  const cardEls = [
+    document.getElementById("card1"),
+    document.getElementById("card2"),
+    document.getElementById("card3")
+  ];
+
+  let currentIndexes = [0, 1, 2];
+
+  function updateCard(cardIndex) {
+    const nextIndex = (currentIndexes[cardIndex] + 3) % testimonials.length;
+    const testimonial = testimonials[nextIndex];
+
+    const card = cardEls[cardIndex];
+    card.style.opacity = 0;
+
+    setTimeout(() => {
+      card.querySelector("h3").textContent = testimonial.name;
+      card.querySelector("p").textContent = testimonial.text;
+      card.style.opacity = 1;
+      currentIndexes[cardIndex] = nextIndex;
+    }, 300);
+  }
+
+
+  cardEls.forEach((card, i) => {
+    card.querySelector("h3").textContent = testimonials[i].name;
+    card.querySelector("p").textContent = testimonials[i].text;
+  });
+
+ 
+  let rotateIndex = 0;
+  setInterval(() => {
+    updateCard(rotateIndex);
+    rotateIndex = (rotateIndex + 1) % 3;
+  }, 2000);
+</script>
+
+
+    <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="ourstory.html">Our Story</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Products</h3>
+        <ul>
+          <li><a href="shop.html">Water Bottles</a></li>
+          <li><a href="shop.html">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Customer Service</h3>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Account</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="track.html">Tracking Order</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Policies</h3>
+        <ul>
+          <li><a href="terms.html">Terms & Condition</a></li>
+          <li><a href="accessibility.html">Accessibility Statement</a></li>
+          <li><a href="refund.html">Refund & Return Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-social">
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+  </footer>
+
+  <!-- Footer Bottom Outside -->
+  <div class="footer-bottom">
+    <p>© 2025 Ec Filter Bottles. All Rights Reserved</p>
+  </div>
+  
+
+<script src="script.js"></script>
+</body>
+</html>
